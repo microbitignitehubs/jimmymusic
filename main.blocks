@@ -1,13 +1,1 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="5|uR(!CSui)|CRs=j7Wp" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="!_C[`?N;.QoV$FC:@|hn"><field name="LEDS">`
-        # # # # # 
-        # # # # # 
-        # # # # # 
-        # # # # # 
-        # # # # #
-        `</field></block></statement></block><block type="device_button_event" id="(`JjuX$c+40mFD(O.d9:" x="50" y="694"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="-+~U`a5P:JlF.zw]0wnI"><field name="LEDS">`
-        . . . . . 
-        . # . # . 
-        . . . . . 
-        # # # # # 
-        . . . . .
-        `</field></block></statement></block><block type="device_button_event" id="y)Zm4ZZ_DlP:ykaV%sk%" x="33" y="1020"><field name="NAME">Button.B</field><statement name="HANDLER"><block type="basic_show_icon" id="LcLW~W_:ZD[+|DsyGOrn"><field name="i">IconNames.Sad</field></block></statement></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="5|uR(!CSui)|CRs=j7Wp" x="0" y="0"><statement name="HANDLER"><block type="music_playable_play" id="I)!7!U|]P{yLYko*uDtu"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="1#{]~f76BUReyRaqH^mQ"><value name="melody"><shadow type="melody_editor" id="D;O:2ov8}Tl-l{QK-3nF"><field name="melody">"- - - - - - - - "</field></shadow></value><value name="bpm"><shadow type="math_number_minmax" id="7[G=0]O:=FTc(Ngipnca"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow><block type="music_string_playable" id="?aU+]wKLG~[$w#i.E-7?"><value name="melody"><shadow type="melody_editor" id="HudiIR*`B_UuH]ibM!tX"><field name="melody">"- - - - - - - - "</field></shadow><block type="melody_editor" id="bpF+EapyOJ@a0Sf!kb3E"><field name="melody">"C5 B C5 D C D C5 B "</field></block></value><value name="bpm"><shadow type="math_number_minmax" id="tPH!6rt3AJzqTp*eJC9p"><mutation min="40" max="500" label="Bpm" precision="0"></mutation><field name="SLIDER">1209999</field></shadow></value></block></value><next><block type="device_print_message" id=",FPD(K~]MO$_2ifII$6e"><value name="text"><shadow type="text" id="0Z_M~5SZ{Qp,yIA)(NOQ"><field name="TEXT"> YAY! HEY HEY HEY HEY!</field></shadow></value></block></next></block></statement></block></xml>
